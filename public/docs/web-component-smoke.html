@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reporting Widgets CDN smoke test</title>
+  <link rel="stylesheet" href="/cdn/mediajel-widgets.css" />
+</head>
+<body>
+  <h1>CDN smoke test</h1>
+  <mj-kpi-scorecard provider="demo" theme="ocean" start-date="2026-12-01" end-date="2026-12-15"></mj-kpi-scorecard>
+  <mj-performance-chart provider="demo" metric="revenue" theme="ocean" start-date="2026-12-01" end-date="2026-12-15"></mj-performance-chart>
+  <mj-breakdown-table provider="demo" dimension="publisher" theme="ocean" start-date="2026-12-01" end-date="2026-12-15"></mj-breakdown-table>
+  <script src="/cdn/mediajel-widgets.global.iife.js"></script>
+  <script>MediajelWidgets.defineWidgets();</script>
+</body>
+</html>
