@@ -45,7 +45,7 @@ export function DemoApp() {
     <div className="demo-shell">
       <header className="demo-header">
         <a className="demo-brand" href="#overview" aria-label="MediaJel reporting widgets home">
-          <img className="demo-brand-logo" src="/docs/brand/mediajel-wordmark-dark.svg" alt="MediaJel" />
+          <img className="demo-brand-logo" src="./docs/brand/mediajel-wordmark-dark.svg" alt="MediaJel" />
           <span><strong>Reporting Widgets</strong></span>
         </a>
         <nav className="demo-nav" aria-label="Demo sections">
