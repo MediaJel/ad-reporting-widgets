@@ -1,27 +1,56 @@
-![MediaJel Reporting Widgets](docs/social-preview.png)
+<div align="center">
+  <img src="docs/social-preview.png" alt="MediaJel Reporting Widgets — embeddable analytics for agencies" width="100%" />
 
-Embeddable, themeable reporting widgets for agencies and the clients they serve. Built with React, TypeScript, and Recharts, with a typed data-provider interface and a complete synthetic-data demo.
+  <p>
+    <a href="https://mediajel.github.io/ad-reporting-widgets/"><img src="https://img.shields.io/badge/▶_Live_demo-0ea5e9?style=flat-square" alt="Live demo" /></a>
+    <a href="https://github.com/MediaJel/ad-reporting-widgets/actions/workflows/ci.yml"><img src="https://github.com/MediaJel/ad-reporting-widgets/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-0ea5e9?style=flat-square" alt="Apache 2.0 license" /></a>
+    <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/React_+_TypeScript-3178c6?style=flat-square&logo=react" alt="React and TypeScript" /></a>
+  </p>
 
-## Included widgets
+  <p><strong>Client-ready advertising reports. Your brand. Your API.</strong><br />
+  Embeddable KPIs, charts, and breakdowns for agencies and the clients they serve.</p>
 
-- **KPI scorecard:** spend, impressions, conversions, attributed revenue, and ROAS, with previous-period comparisons
-- **Performance chart:** daily spend, impressions, conversions, revenue, or ROAS
-- **Breakdown table:** campaign, publisher, creative, or placement performance with sorting and pagination
+  <p>
+    <a href="https://mediajel.github.io/ad-reporting-widgets/">🌐 Explore the live demo</a> ·
+    <a href="docs/demo.webm">🎬 Watch the walkthrough</a> ·
+    <a href="docs/data-provider.md">🔌 Data-provider guide</a> ·
+    <a href="docs/architecture.md">🏗️ Architecture</a>
+  </p>
+</div>
 
-## Why it is useful
+---
 
-- Use the components with any reporting API by implementing one provider interface.
-- Embed with React or plain HTML through Web Components.
-- Apply agency and client themes without leaking page styles.
-- Render loading, error, and empty states consistently.
-- Print client-ready reports with dedicated print styles.
-- Evaluate everything locally with synthetic data and no credentials.
+## ✨ Three widgets. One reporting surface.
 
-![Agency reporting dashboard](docs/demo-dashboard.png)
+<table>
+  <tr>
+    <td width="33%"><strong>📊 KPI scorecards</strong><br />Spend, impressions, conversions, attributed revenue, and ROAS—with previous-period comparisons.</td>
+    <td width="33%"><strong>📈 Performance charts</strong><br />Daily trends for spend, impressions, conversions, revenue, or ROAS.</td>
+    <td width="33%"><strong>🔎 Breakdown tables</strong><br />Campaign, publisher, creative, or placement performance with sorting and pagination.</td>
+  </tr>
+</table>
 
-**[Watch the recorded demo](docs/demo.webm)**
+### Built for real agency workflows
 
-## Run the demo
+- 🔌 **Bring any reporting API** by implementing one typed provider interface.
+- ⚛️ **Embed your way** with React components or plain-HTML Web Components.
+- 🎨 **Make every report yours** with agency and client themes isolated from page styles.
+- 🧭 **Handle every state** with consistent loading, error, and empty experiences.
+- 🖨️ **Share client-ready output** with dedicated print styling.
+- 🧪 **Evaluate without credentials** using the complete synthetic agency demo.
+
+## 🎬 See it in action
+
+<a href="https://mediajel.github.io/ad-reporting-widgets/">
+  <img src="docs/demo-dashboard.png" alt="Interactive agency reporting dashboard with KPIs, performance chart, and publisher breakdown" width="100%" />
+</a>
+
+<p align="center"><strong><a href="https://mediajel.github.io/ad-reporting-widgets/">Open the interactive demo</a></strong> · <a href="docs/demo.webm">Watch the recorded walkthrough</a></p>
+
+The demo includes three fictional clients, six themes, date-range controls, metric and dimension controls, pagination, provider failure states, print output, and copyable embed code.
+
+## 🚀 Run the demo
 
 Requires Bun 1.3.8 or compatible tooling.
 
@@ -34,9 +63,7 @@ bun run dev
 
 Open **http://localhost:4173**.
 
-The demo includes three fictional clients, six themes, date-range controls, metric and dimension controls, pagination, provider failure states, print output, and copyable embed code.
-
-## React quickstart
+## ⚛️ React quickstart
 
 ```tsx
 import {
@@ -61,7 +88,7 @@ export function Dashboard() {
 }
 ```
 
-## Web Component quickstart
+## 🧩 Web Component quickstart
 
 ```html
 <link rel="stylesheet" href="dist/cdn/mediajel-widgets.css" />
@@ -77,7 +104,7 @@ export function Dashboard() {
 
 The CDN bundle includes React and the chart runtime. The ESM package keeps React as an external dependency and includes TypeScript declarations.
 
-## Implement your provider
+## 🔌 Implement your provider
 
 ```ts
 import type { ReportDataProvider } from "@mediajel/reporting-widgets";
@@ -100,11 +127,18 @@ export const agencyProvider: ReportDataProvider = {
 
 See [the data-provider guide](docs/data-provider.md) for field definitions and an API-backed example.
 
-## Themes
+## 🎨 Six themes included
 
-`ocean`, `violet`, `emerald`, `amber`, `midnight`, and `light` are included. The `midnight` theme provides a dark reporting surface; the others are light surfaces with different accent colors.
+| Theme | Best for |
+|---|---|
+| 🌊 `ocean` | Cool blue agency reporting |
+| 🟣 `violet` | Bold, modern client portals |
+| 🟢 `emerald` | Growth and performance dashboards |
+| 🟡 `amber` | Warm, high-contrast reports |
+| 🌑 `midnight` | Dark reporting surfaces |
+| ⚪ `light` | Minimal white-label embedding |
 
-## Build and verify
+## ✅ Build and verify
 
 ```bash
 bun run typecheck   # TypeScript checks
@@ -115,7 +149,7 @@ bun run check       # All of the above
 
 The project includes unit tests, rendering tests, and real browser checks for client controls, sorting, pagination, failure states, responsive layout, and print CSS.
 
-## Project structure
+## 🗂️ Project structure
 
 ```text
 src/
@@ -132,11 +166,11 @@ dist/
 └── demo/
 ```
 
-## Scope
+## 🧭 Scope
 
 The public package is self-contained and uses synthetic data. It does not require MediaJel credentials, private services, or production data. Hosted MediaJel supplies managed connectors, production attribution, multi-tenant access control, and white-label client reporting.
 
-## Community
+## 🤝 Community
 
 - [Contributing](CONTRIBUTING.md)
 - [Security](SECURITY.md)
@@ -144,6 +178,11 @@ The public package is self-contained and uses synthetic data. It does not requir
 - [Changelog](CHANGELOG.md)
 - [Architecture](docs/architecture.md)
 
-## License
+## 📄 License
 
 [Apache License 2.0](LICENSE)
+
+---
+
+<p align="center"><strong>More from MediaJel Engineering</strong><br />
+<a href="https://github.com/MediaJel/mediajel-tracker">Universal Tracker</a> · <a href="https://github.com/MediaJel/ai-pr-review">AI PR Review</a> · <a href="https://mediajel.github.io/med-relations/">Engineering Notes</a></p>
