@@ -168,7 +168,7 @@ dist/
 
 ## 🧭 Scope
 
-The public package is self-contained and uses synthetic data. It does not require MediaJel credentials, private services, or production data. Hosted MediaJel supplies managed connectors, production attribution, multi-tenant access control, and white-label client reporting.
+The public package is self-contained and uses synthetic data. It does not require MediaJel credentials, private services, or production data. [Hosted MediaJel](https://mediajel.github.io/channel-partner-landing/) supplies managed connectors, production attribution, multi-tenant access control, and white-label client reporting.
 
 ## 🤝 Community
 
@@ -185,4 +185,4 @@ The public package is self-contained and uses synthetic data. It does not requir
 ---
 
 <p align="center"><strong>More from MediaJel Engineering</strong><br />
-<a href="https://github.com/MediaJel/mediajel-tracker">Universal Tracker</a> · <a href="https://github.com/MediaJel/ai-pr-review">AI PR Review</a> · <a href="https://mediajel.github.io/med-relations/">Engineering Notes</a></p>
+<a href="https://github.com/MediaJel/mediajel-tracker">Universal Tracker</a> · <a href="https://github.com/MediaJel/ai-pr-review">AI PR Review</a> · <a href="https://mediajel.github.io/med-relations/">Engineering Notes</a> · <a href="https://mediajel.github.io/channel-partner-landing/">For agencies &amp; partners</a></p>
